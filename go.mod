@@ -6,7 +6,7 @@ toolchain go1.26.11
 
 require (
 	github.com/anthropics/anthropic-sdk-go/v2 v2.11.0
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/google/uuid v1.6.0
 	github.com/hashicorp/vault/api v1.23.0
 	github.com/hashicorp/vault/api/auth/kubernetes v0.12.0
